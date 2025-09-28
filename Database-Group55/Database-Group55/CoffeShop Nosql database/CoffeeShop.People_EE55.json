@@ -1,0 +1,66 @@
+[{
+  "_id": 1,
+  "name": "Alice",
+  "phone": "0704634165",
+  "role": "Customers"
+},
+{
+  "_id": 2,
+  "name": "Nisha",
+  "phone": "0713487490",
+  "role": "Customers"
+},
+{
+  "_id": 3,
+  "name": "Dayana",
+  "phone": [
+    "0785643910",
+    "0735270648"
+  ],
+  "role": "Customers"
+},
+{
+  "_id": 4,
+  "name": "Alwis",
+  "phone": "0913847297",
+  "role": "Customers"
+},
+{
+  "_id": 5,
+  "name": "Anny",
+  "phone": "0826179710",
+  "role": "Customers"
+},
+{
+  "_id": 6,
+  "name": "John Doe",
+  "contact": "0713950938",
+  "role": "Servants"
+},
+{
+  "_id": 7,
+  "name": "Akbar",
+  "contact": [
+    "0715638567",
+    "0627840381"
+  ],
+  "role": "Servants"
+},
+{
+  "_id": 8,
+  "name": "Sathisha",
+  "contact": "0638629401",
+  "role": "Servants"
+},
+{
+  "_id": 9,
+  "name": "Sunil",
+  "contact": "0771234567",
+  "role": "Servants"
+},
+{
+  "_id": 10,
+  "name": "Anjali",
+  "contact": "0779876543",
+  "role": "Servants"
+}]

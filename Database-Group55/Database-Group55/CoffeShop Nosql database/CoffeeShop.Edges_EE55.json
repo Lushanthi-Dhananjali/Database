@@ -1,0 +1,120 @@
+[{
+  "_id": {
+    "$oid": "68c2c8e235b940085706d806"
+  },
+  "from": 1,
+  "to": 2,
+  "since": 2023,
+  "strength": 0.9,
+  "context": "work"
+},
+{
+  "_id": {
+    "$oid": "68c2c8e235b940085706d807"
+  },
+  "from": 1,
+  "to": 6,
+  "since": 2022,
+  "strength": 0.7,
+  "context": "shop"
+},
+{
+  "_id": {
+    "$oid": "68c2c8e235b940085706d808"
+  },
+  "from": 2,
+  "to": 3,
+  "since": 2021,
+  "strength": 0.8,
+  "context": "school"
+},
+{
+  "_id": {
+    "$oid": "68c2c8e235b940085706d809"
+  },
+  "from": 2,
+  "to": 7,
+  "since": 2023,
+  "strength": 0.6,
+  "context": "cafe"
+},
+{
+  "_id": {
+    "$oid": "68c2c8e235b940085706d80a"
+  },
+  "from": 3,
+  "to": 4,
+  "since": 2020,
+  "strength": 0.75,
+  "context": "neighborhood"
+},
+{
+  "_id": {
+    "$oid": "68c2c8e235b940085706d80b"
+  },
+  "from": 3,
+  "to": 8,
+  "since": 2024,
+  "strength": 0.5,
+  "context": "delivery"
+},
+{
+  "_id": {
+    "$oid": "68c2c8e235b940085706d80c"
+  },
+  "from": 4,
+  "to": 5,
+  "since": 2022,
+  "strength": 0.85,
+  "context": "gym"
+},
+{
+  "_id": {
+    "$oid": "68c2c8e235b940085706d80d"
+  },
+  "from": 4,
+  "to": 9,
+  "since": 2023,
+  "strength": 0.55,
+  "context": "university"
+},
+{
+  "_id": {
+    "$oid": "68c2c8e235b940085706d80e"
+  },
+  "from": 5,
+  "to": 10,
+  "since": 2021,
+  "strength": 0.6,
+  "context": "work"
+},
+{
+  "_id": {
+    "$oid": "68c2c8e235b940085706d80f"
+  },
+  "from": 6,
+  "to": 7,
+  "since": 2022,
+  "strength": 0.65,
+  "context": "staff"
+},
+{
+  "_id": {
+    "$oid": "68c2c8e235b940085706d810"
+  },
+  "from": 7,
+  "to": 8,
+  "since": 2021,
+  "strength": 0.7,
+  "context": "staff"
+},
+{
+  "_id": {
+    "$oid": "68c2c8e235b940085706d811"
+  },
+  "from": 9,
+  "to": 10,
+  "since": 2022,
+  "strength": 0.8,
+  "context": "staff"
+}]

@@ -1,0 +1,27 @@
+[{
+  "_id": {
+    "$oid": "6895c54b0a8e0f5371eec4b1"
+  },
+  "paymentId": 1,
+  "method": "Cash",
+  "amount": 7,
+  "orderId": 1
+},
+{
+  "_id": {
+    "$oid": "6895c54b0a8e0f5371eec4b2"
+  },
+  "paymentId": 2,
+  "orderId": 2,
+  "method": "Card",
+  "amount": 4
+},
+{
+  "_id": {
+    "$oid": "6895ddc60a8e0f5371eec4b7"
+  },
+  "paymentId": 3,
+  "method": "Cash",
+  "amount": 3,
+  "orderId": 3
+}]

@@ -1,0 +1,78 @@
+[{
+  "_id": {
+    "$oid": "6894f1f3c278a4ba86eec4bf"
+  },
+  "servantId": 1,
+  "name": "John Doe",
+  "active": "true",
+  "contact": "0713950938",
+  "salary": 50000,
+  "address": {
+    "street": "123 MC street",
+    "city": "Colombo"
+  }
+},
+{
+  "_id": {
+    "$oid": "6894fd94bd941ff7e4eec4a9"
+  },
+  "servantId": 2,
+  "name": "Akbar",
+  "active": "false",
+  "contact": [
+    "0715638567",
+    "0627840381"
+  ],
+  "salary": 45000,
+  "address": {
+    "street": "43 Maha Uyana street",
+    "city": "Kandy"
+  }
+},
+{
+  "_id": {
+    "$oid": "6894ff4fbd941ff7e4eec4ab"
+  },
+  "servantId": 3,
+  "name": "Sathisha",
+  "active": "true",
+  "contact": "0638629401",
+  "address": {
+    "strees": "51A Roser street",
+    "city": "Kurunagala"
+  },
+  "salary": 55000
+},
+{
+  "_id": {
+    "$oid": "68c2306b7ab3076f55836267"
+  },
+  "servant_id": 4,
+  "name": "Sunil",
+  "address": "Colombo",
+  "contact": "0771234567",
+  "salary": 45000,
+  "active": true
+},
+{
+  "_id": {
+    "$oid": "68c2306b7ab3076f55836268"
+  },
+  "servant_id": 5,
+  "name": "Anjali",
+  "address": "Kandy",
+  "contact": "0779876543",
+  "salary": 47000,
+  "active": true
+},
+{
+  "_id": {
+    "$oid": "68c2306b7ab3076f55836269"
+  },
+  "servant_id": 6,
+  "name": "Manoj",
+  "address": "Galle",
+  "contact": "0713456789",
+  "salary": 46000,
+  "active": false
+}]

@@ -1,0 +1,89 @@
+[{
+  "_id": {
+    "$oid": "6894ea7ec278a4ba86eec4bc"
+  },
+  "customername": "Alice",
+  "products": {
+    "$oid": "6894c74bc278a4ba86eec4b0"
+  },
+  "quantity": 2,
+  "total": 7,
+  "orderdate": {
+    "$date": "2025-07-07T18:03:42.323Z"
+  },
+  "orderId": 1,
+  "serveby": 2,
+  "status": "Completed",
+  "customers": {
+    "$oid": "6894dfc2c278a4ba86eec4b3"
+  },
+  "servants": {
+    "$oid": "6894fd94bd941ff7e4eec4a9"
+  },
+  "productname": "Espresso",
+  "productId": 6,
+  "payment": {
+    "$oid": "6895c54b0a8e0f5371eec4b1"
+  },
+  "paymentId": 1,
+  "customerId": 1
+},
+{
+  "_id": {
+    "$oid": "6894ea7ec278a4ba86eec4bd"
+  },
+  "customername": "Nisha",
+  "products": {
+    "$oid": "6894c836c278a4ba86eec4b1"
+  },
+  "quantity": 1,
+  "total": 4,
+  "orderdate": {
+    "$date": "2025-06-07T18:03:42.323Z"
+  },
+  "orderId": 2,
+  "serveby": 1,
+  "status": "not Completed",
+  "customers": {
+    "$oid": "6894dfc2c278a4ba86eec4b4"
+  },
+  "productname": "Cappuccino",
+  "servants": {
+    "$oid": "6894f1f3c278a4ba86eec4bf"
+  },
+  "productId": 7,
+  "payment": {
+    "$oid": "6895c54b0a8e0f5371eec4b2"
+  },
+  "paymentId": 2
+},
+{
+  "_id": {
+    "$oid": "6894ecc8c278a4ba86eec4be"
+  },
+  "orderId": 3,
+  "customername": "Anny",
+  "products": {
+    "$oid": "6894c4bdc278a4ba86eec4ab"
+  },
+  "quantity": 1,
+  "total": 3,
+  "orderdate": {
+    "$date": "2025-06-08T00:00:00.000Z"
+  },
+  "status": "Completed",
+  "servedby": 1,
+  "customers": {
+    "$oid": "6894e46cc278a4ba86eec4b8"
+  },
+  "productname": "Amricano",
+  "servants": {
+    "$oid": "6894f1f3c278a4ba86eec4bf"
+  },
+  "productId": 1,
+  "customerId": 5,
+  "payment": {
+    "$oid": "6895ddc60a8e0f5371eec4b7"
+  },
+  "paymentId": 3
+}]

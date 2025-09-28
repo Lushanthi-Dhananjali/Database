@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "6894dfc2c278a4ba86eec4b3"
+  },
+  "name": "Alice",
+  "email": "alice@gmail.com",
+  "phone": "0704634165",
+  "customerId": 1
+},
+{
+  "_id": {
+    "$oid": "6894dfc2c278a4ba86eec4b4"
+  },
+  "name": "Nisha",
+  "email": "nish@gmail.com",
+  "phone": "0713487490",
+  "customerId": 2
+},
+{
+  "_id": {
+    "$oid": "6894e199c278a4ba86eec4b5"
+  },
+  "name": "Dayana",
+  "email": "Dani5@gmail.com",
+  "phone": [
+    "0785643910",
+    "0735270648"
+  ],
+  "customerId": 3
+},
+{
+  "_id": {
+    "$oid": "6894e2f4c278a4ba86eec4b7"
+  },
+  "name": "Alwis",
+  "email": [
+    "alwis@gmail.com",
+    "amir@gmail.com"
+  ],
+  "phone": "0913847297",
+  "customerId": 4
+},
+{
+  "_id": {
+    "$oid": "6894e46cc278a4ba86eec4b8"
+  },
+  "name": "Anny",
+  "email": "anny@gmail.com",
+  "phone": "0826179710",
+  "customerId": 5
+},
+{
+  "_id": {
+    "$oid": "6894e46cc278a4ba86eec4b9"
+  },
+  "name": "Kaushi",
+  "email": "kash@gmail.com",
+  "phone": "0812739472",
+  "customerId": 6
+}]

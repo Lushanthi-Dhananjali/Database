@@ -1,0 +1,35 @@
+[{
+  "_id": {
+    "$oid": "6895c8ee0a8e0f5371eec4b5"
+  },
+  "supplierId": 1,
+  "name": "Lanka Beans Co.",
+  "address": {
+    "street": "No.12, Bean street",
+    "city": "Colombo"
+  },
+  "contact": "011-8937285",
+  "email": "beans@lankaco.com",
+  "product": [
+    "Coffee",
+    "Mocha",
+    "Hot Chocolate"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6895c8ee0a8e0f5371eec4b6"
+  },
+  "suppliersId": 2,
+  "name": "Fresh Milk Pvt Ltd",
+  "address": {
+    "street": "No.45, Dairy Road",
+    "city": "Kandy"
+  },
+  "contact": "011-5628593",
+  "email": "milk@freshmilk.lk",
+  "product": [
+    "Cappuccino",
+    "Green Tea"
+  ]
+}]

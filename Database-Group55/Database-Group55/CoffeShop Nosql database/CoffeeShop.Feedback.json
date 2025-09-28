@@ -1,0 +1,26 @@
+[{
+  "_id": {
+    "$oid": "6895c7a80a8e0f5371eec4b3"
+  },
+  "feedbackId": 1,
+  "customername": "Alice",
+  "rating": 5,
+  "comment": "Loved the Espresso!",
+  "customerId": 1,
+  "customers": {
+    "$oid": "6894dfc2c278a4ba86eec4b3"
+  }
+},
+{
+  "_id": {
+    "$oid": "6895c7a80a8e0f5371eec4b4"
+  },
+  "feedbackId": 2,
+  "customername": "Nisha",
+  "rating": 4,
+  "comment": "Nice service ,but a bit slow.",
+  "customerId": 2,
+  "customers": {
+    "$oid": "6894dfc2c278a4ba86eec4b4"
+  }
+}]

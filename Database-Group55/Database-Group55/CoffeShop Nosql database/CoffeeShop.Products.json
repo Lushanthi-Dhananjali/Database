@@ -1,0 +1,79 @@
+[{
+  "_id": {
+    "$oid": "6894c4bdc278a4ba86eec4ab"
+  },
+  "name": "Americano",
+  "price": 3,
+  "category": "Coffee",
+  "available": true,
+  "productId": 1
+},
+{
+  "_id": {
+    "$oid": "6894c65fc278a4ba86eec4ac"
+  },
+  "name": "Mocha",
+  "price": 4.25,
+  "category": "Coffee",
+  "available": true,
+  "productId": 2
+},
+{
+  "_id": {
+    "$oid": "6894c65fc278a4ba86eec4ad"
+  },
+  "name": "Caramel Frappuccino",
+  "price": 5,
+  "category": "Cold Coffee",
+  "available": false,
+  "productId": 3
+},
+{
+  "_id": {
+    "$oid": "6894c65fc278a4ba86eec4ae"
+  },
+  "name": "Hot Chocolate",
+  "price": 3.75,
+  "category": "Beverage",
+  "available": true,
+  "productId": 4
+},
+{
+  "_id": {
+    "$oid": "6894c74bc278a4ba86eec4af"
+  },
+  "name": "Green Tea",
+  "price": 2.5,
+  "category": "Tea",
+  "available": true,
+  "productId": 5
+},
+{
+  "_id": {
+    "$oid": "6894c74bc278a4ba86eec4b0"
+  },
+  "name": "Espresso",
+  "price": 3.5,
+  "category": "Coffee",
+  "available": true,
+  "productId": 6
+},
+{
+  "_id": {
+    "$oid": "6894c836c278a4ba86eec4b1"
+  },
+  "name": "Cappucino",
+  "price": 4,
+  "category": "Coffee",
+  "available": true,
+  "productId": 7
+},
+{
+  "_id": {
+    "$oid": "6894c836c278a4ba86eec4b2"
+  },
+  "name": "Iced Latt e",
+  "price": 4.5,
+  "category": "Cold Coffee",
+  "available": false
+}]

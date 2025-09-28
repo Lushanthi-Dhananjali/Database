@@ -1,0 +1,32 @@
+[{
+  "_id": {
+    "$oid": "6895c00e0a8e0f5371eec4af"
+  },
+  "itemId": 1,
+  "name": "Hot Chocolate",
+  "quantity": 50,
+  "supplierId": 1,
+  "productId": 4,
+  "products": {
+    "$oid": "6894c65fc278a4ba86eec4ae"
+  },
+  "suppliers": {
+    "$oid": "6895c8ee0a8e0f5371eec4b5"
+  }
+},
+{
+  "_id": {
+    "$oid": "6895c00e0a8e0f5371eec4b0"
+  },
+  "itemId": 2,
+  "name": "Cappucino",
+  "quantity": 100,
+  "supplierId": 2,
+  "productId": 7,
+  "products": {
+    "$oid": "6894c836c278a4ba86eec4b1"
+  },
+  "suppliers": {
+    "$oid": "6895c8ee0a8e0f5371eec4b6"
+  }
+}]

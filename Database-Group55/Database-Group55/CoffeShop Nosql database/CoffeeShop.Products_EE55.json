@@ -1,0 +1,80 @@
+[{
+  "_id": 101,
+  "name": "Americano",
+  "price": 3,
+  "category": "Coffee",
+  "available": true,
+  "productId": 1
+},
+{
+  "_id": 102,
+  "name": "Mocha",
+  "price": 4.25,
+  "category": "Coffee",
+  "available": true,
+  "productId": 2
+},
+{
+  "_id": 103,
+  "name": "Caramel Frappuccino",
+  "price": 5,
+  "category": "Cold Coffee",
+  "available": false,
+  "productId": 3
+},
+{
+  "_id": 104,
+  "name": "Hot Chocolate",
+  "price": 3.75,
+  "category": "Beverage",
+  "available": true,
+  "productId": 4
+},
+{
+  "_id": 105,
+  "name": "Green Tea",
+  "price": 2.5,
+  "category": "Tea",
+  "available": true,
+  "productId": 5
+},
+{
+  "_id": 106,
+  "name": "Espresso",
+  "price": 3.5,
+  "category": "Coffee",
+  "available": true,
+  "productId": 6
+},
+{
+  "_id": 107,
+  "name": "Cappucino",
+  "price": 4,
+  "category": "Coffee",
+  "available": true,
+  "productId": 7
+},
+{
+  "_id": 108,
+  "name": "Iced Latt e",
+  "price": 4.5,
+  "category": "Cold Coffee",
+  "available": false,
+  "productId": 8
+},
+{
+  "_id": 109,
+  "name": "Spice Rack",
+  "price": 4,
+  "category": "Accessory",
+  "available": true,
+  "productId": 9
+},
+{
+  "_id": 110,
+  "name": "Steel Kettle",
+  "price": 3,
+  "category": "Appliance",
+  "available": true,
+  "productId": 10
+}]
